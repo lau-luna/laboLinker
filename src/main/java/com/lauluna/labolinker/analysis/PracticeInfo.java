@@ -8,7 +8,7 @@ public class PracticeInfo {
     private static HashMap<String, String[]> tabla = new HashMap<>(){{
         put("calc-bi", new String[] {"133", "Calcemia"});
         put("fosf-bi", new String[] {"-1", "Fostemia"});
-        put("hdlfast", new String[] {"1035", "HDL total"});
+        put("hdlfast", new String[] {"1035", "Colesterol HDL total"});
         put("alb", new String[] {"-1", "Albuminemia"});
         put("alpl", new String[] {"357", "Fosfatasa Alcalina"});
         put("ami", new String[] {"-1", "Amilasemia"});
@@ -27,6 +27,7 @@ public class PracticeInfo {
         put("tgl", new String[] {"876", "Triglicéridos"});
         put("urel", new String[] {"902", "Uremia"});
         put("uril", new String[] {"904", "Uricemia"});
+        put("ldl", new String[] {"1040", "Colesterol LDL"});
     }};
 
     public static String[] getInfo(String practiceAcronym) {

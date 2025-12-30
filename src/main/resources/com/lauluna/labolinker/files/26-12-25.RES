@@ -1,0 +1,3 @@
+1         ;N;Ábalos, Omar        ;            ;   ; ;12/26/25;00:00:00;OK; 8;CKL   ;    172,2;U/L;COLL  ;      198;mg/dL;CREL  ;    1,049;MG/DL;GLUL  ;    104,2;mg/dL;GOTL  ;    20,65;U/L;GPTL  ;    21,51;U/L;HDLfas;     35,8;mg/dL;TGL   ;    196,6;mg/dL
+2         ;N;Funes, Nora         ;            ;   ; ;12/26/25;00:00:00;OK; 5;COLL  ;    189,2;mg/dL;CREL  ;   0,9868;MG/DL;GLUL  ;    109,6;mg/dL;TGL   ;      170;mg/dL;UREL  ;    45,19;mg/dL
+3         ;N;Pérez, Tatiana      ;            ;   ; ;12/26/25;00:00:00;OK; 5;COLL  ;    198,8;mg/dL;CREL  ;   0,8839;MG/DL;HDLfas;    66,79;mg/dL;TGL   ;      182;mg/dL;UREL  ;    12,84;mg/dL

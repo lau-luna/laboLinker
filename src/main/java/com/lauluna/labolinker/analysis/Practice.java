@@ -10,7 +10,6 @@ public class Practice {
     private final String practiceName;
     private String value;
 
-    // TODO: Once created the class PracticeInfo, complete this constructor using getInfo().
     public Practice(String practiceAcronym, String value){
         try{
             String[] practiceInfo = getPracticeInfo(practiceAcronym);
