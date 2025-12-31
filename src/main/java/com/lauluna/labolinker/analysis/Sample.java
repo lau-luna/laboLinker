@@ -1,12 +1,12 @@
 package com.lauluna.labolinker.analysis;
 
+import java.time.LocalDate;
 import java.util.ArrayList;
-import java.util.Date;
 
 public class Sample {
     private int number;
     private String name;
-    private Date date;
+    private LocalDate date;
     private ArrayList<Practice> practices;
 
     /**
@@ -15,7 +15,21 @@ public class Sample {
      * @param name
      * @param date
      */
-    public Sample(int number, String name, Date date){
+    public Sample(int number, String name, LocalDate date){
+        this.number = number;
+        this.name = name;
+        this.date = date;
+        this.practices = new ArrayList<>();
+    }
+
+    /**
+     * Class constructor
+     * @param number
+     * @param name
+     * @param date
+     * @param samples
+     */
+    public Sample(int number, String name, LocalDate date, ArrayList<Sample> samples){
         this.number = number;
         this.name = name;
         this.date = date;
@@ -38,7 +52,7 @@ public class Sample {
         this.practices.add(p);
     }
 
-    public void setDate(Date date) {
+    public void setDate(LocalDate date) {
         this.date = date;
     }
 

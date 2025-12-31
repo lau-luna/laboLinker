@@ -60,7 +60,7 @@ public class Practice {
     }
 
     public static void main(String[] args) {
-        Practice p1 = new Practice("gplsd","150");
+        Practice p1 = new Practice("FOS","150");
         System.out.println(Arrays.toString(p1.getInfo()));
     }
 }
