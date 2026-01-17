@@ -37,6 +37,29 @@
       <version>${junit.version}</version>
       <scope>test</scope>
     </dependency>
+      <dependency>
+          <groupId>net.sf.ucanaccess</groupId>
+          <artifactId>ucanaccess</artifactId>
+          <version>5.0.1</version>
+      </dependency>
+      <dependency>
+          <groupId>org.hsqldb</groupId>
+          <artifactId>hsqldb</artifactId>
+          <version>2.5.1</version>
+      </dependency>
+      <!-- SQLite JDBC -->
+      <dependency>
+          <groupId>org.xerial</groupId>
+          <artifactId>sqlite-jdbc</artifactId>
+          <version>3.42.0.0</version>
+      </dependency>
+
+      <!-- Jackcess para Access (si todavía lo necesitas) -->
+      <dependency>
+          <groupId>com.healthmarketscience.jackcess</groupId>
+          <artifactId>jackcess</artifactId>
+          <version>4.0.1</version>
+      </dependency>
   </dependencies>
 
   <build>
